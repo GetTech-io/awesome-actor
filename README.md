@@ -55,6 +55,7 @@ Say hi on twitter to [HerbaPeter](https://twitter.com/HerbaPeter) or [GetTechio]
 - [Quasar](https://github.com/puniverse/quasar) - Fibers, Channels and Actors for the JVM. [docs](http://docs.paralleluniverse.co/quasar/)  
 - [Riker](https://github.com/riker-rs/riker/) - Easily build efficient, highly concurrent and resilient applications. An Actor Framework for Rust. [riker.rs](https://riker.rs)  
 - [Rotor](https://github.com/basiliscos/cpp-rotor) - Event loop friendly C++ actor micro-framework  
+- [Sieveplate](https://github.com/ssmurfgg04-gif/sieveplate) - Cell runtime in Rust: persistent actors sleep at zero idle cost, wake in microseconds, transact with rollback, and communicate only through capability-gated channels.
 - [SObjectizer](https://github.com/Stiffstream/sobjectizer) - SObjectizer is one of a few cross-platform and OpenSource "actor frameworks" for C++. But SObjectizer supports not only Actor Model, but also Publish-Subscribe Model and CSP-like channels. The goal of SObjectizer is significant simplification of development of concurrent and multithreaded applications in C++.  
 - [Tarant](https://github.com/tarantx) - Fullstack composable actor system for Typescript/Javascript implementing an extensible framework that allows to focus in domain logic and delegate the rest to the platform.
 
